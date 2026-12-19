@@ -1,0 +1,9 @@
+/* Ring Runner stage: one full-window canvas, letterboxed by the page. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0a1622; overflow: hidden; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  background: radial-gradient(120% 120% at 50% 30%, #16324a 0%, #0a1622 70%); }
+#sky { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block;
+  box-shadow: 0 18px 70px rgba(0,0,0,.55); cursor: crosshair; }
+#vignette { position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(90% 90% at 50% 45%, transparent 62%, rgba(4,12,20,.38) 100%); }
